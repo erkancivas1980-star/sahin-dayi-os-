@@ -1,6 +1,6 @@
 bu işletim sistemi geliştirme altındadır 
 
-##IÇINDEKILEr##
+IÇINDEKILER:
 roblox ve minecraft
 terminal
 werb tarayıcısı(firefox)
